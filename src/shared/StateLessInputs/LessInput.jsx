@@ -1,8 +1,8 @@
 import React from "react";
 
-const LessInput = ({type, placeholder, label, classes, isDate, onShangeProps}) => {
+const LessInput = ({type, placeholder, label, classes, isDate, onShangeProps, propsName}) => {
     return (
-        <input type={type} placeholder={placeholder} className={classes} onChange={() => onShangeProps()} />
+        <input name={propsName} type={type} placeholder={placeholder} className={classes} onChange={(e) => onShangeProps(e.target.value)} />
     ) 
 };
 
